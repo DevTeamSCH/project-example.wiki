@@ -6,36 +6,36 @@ Note: We love dogs, kitties and [cucumbers](https://www.youtube.com/watch?v=DXRk
 
 == 4th week==
 
-[Milestone]()
+[Milestone](https://github.com/DevTeamSCH/project-example/milestone/2)
 
 Note: 
 
 == 6th week==
 
-[Milestone]()
+[Milestone](https://github.com/DevTeamSCH/project-example/milestone/3)
 
 Note: 
 
 == 8th week==
 
-[Milestone]()
+[Milestone](https://github.com/DevTeamSCH/project-example/milestone/4)
 
 Note: 
 
 == 10th week==
 
-[Milestone]()
+[Milestone](https://github.com/DevTeamSCH/project-example/milestone/5)
 
 Note: 
 
 == 12th week==
 
-[Milestone]()
+[Milestone](https://github.com/DevTeamSCH/project-example/milestone/6)
 
 Note: 
 
 == 14th week==
 
-[Milestone]()
+[Milestone](https://github.com/DevTeamSCH/project-example/milestone/7)
 
 Note: 
