@@ -2,7 +2,7 @@
 
 [Milestone](https://github.com/DevTeamSCH/project-example/milestone/1)
 
-Note: Short note on iteration. We love [kitties and cucumbers](https://www.youtube.com/watch?v=DXRkXmEK44U)
+Note: --- [Short note on iteration.](https://www.youtube.com/watch?v=DXRkXmEK44U) ---
 
 == 4th week==
 
