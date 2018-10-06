@@ -2,7 +2,7 @@
 
 [Milestone](https://github.com/DevTeamSCH/project-example/milestone/1)
 
-Note: --- [Short note on here.](https://www.youtube.com/watch?v=DXRkXmEK44U) ---
+Note: --- [Short note here.](https://www.youtube.com/watch?v=DXRkXmEK44U) ---
 
 == 4th week==
 
